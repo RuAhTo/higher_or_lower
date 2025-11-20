@@ -1,0 +1,19 @@
+{
+    "files.insertFinalNewline": true,
+    "C_Cpp.default.cppStandard": "c++23",
+    "code-runner.runInTerminal": true,
+    "files.associations": {
+        "__bit_reference": "cpp",
+        "__node_handle": "cpp",
+        "bitset": "cpp",
+        "deque": "cpp",
+        "limits": "cpp",
+        "locale": "cpp",
+        "optional": "cpp",
+        "ratio": "cpp",
+        "vector": "cpp",
+        "array": "cpp",
+        "iostream": "cpp",
+        "string": "cpp"
+    }
+}
